@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-5ff98dfdcd4d1846af0497a4",
+      "fullName": "Emeledor Divine",
+      "username": "divine",
+      "email": "emeledoroyintari@gmail.com",
+      "phone": "07072401177",
+      "passwordHash": "a011510ac22a286b955c2921437fde80:c8eaf48e1f05d01641976c3f522dc8189b1a250327816009c887faa34f0803237da5be855b99c0c7e37e0feef11754dae09fb6ae61a7dc68e885d8ff109888f9",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-f3e8298236d912fbd998c94f",
+      "createdAt": "2026-11-30T12:52:08.126Z",
+      "activatedAt": "2026-11-30T12:52:08.126Z"
+    },
+    {
       "id": "USER-00916c835a2a6e55632c0034",
       "fullName": "Adaora ejikeme Doris",
       "username": "dora234",
