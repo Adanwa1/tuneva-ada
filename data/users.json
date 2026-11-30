@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-0104d947d3539f8a7d307071",
+      "fullName": "Chisom Gabriel ohakwe",
+      "username": "chisomzy",
+      "email": "chisomgabrielohakwe@gmail.com",
+      "phone": "07064242178",
+      "passwordHash": "4e6d6705410cba758105ec065933254b:e420d8b700092ee41404f31ee4f5d32d100478bc5d7ea123328ee65157392f6a1f64e13f3202ed3c49d0c43aff107a5aec2b3a25c051d0dcd2f3acaebbfb16fa",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-8f239fbd0b147ae0d5c60f8b",
+      "createdAt": "2026-11-30T18:20:27.522Z",
+      "activatedAt": "2026-11-30T18:20:27.522Z"
+    },
+    {
       "id": "USER-bb3236f2ac88720e8729f2c3",
       "fullName": "Kehinde Diya",
       "username": "okehinde12345",
