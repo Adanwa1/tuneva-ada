@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-69d6d2a736c6982ca3499b2f",
+      "fullName": "EGAJI JOY",
+      "username": "natacha",
+      "email": "egajijoy2003@gmail.com",
+      "phone": "08139978159",
+      "passwordHash": "b22d10a55c26caf71398b1950e5ffd65:48b9e350474e22fb01915a6295d51e63fef9933726baa583dceb1a1dfb6bbfab0e31e2daa78889075bd4058fbb1f81fe6a6951cb51a6ba7ced48ec4ecf6804a0",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-deece37a2cc3c2d7e3b27a39",
+      "createdAt": "2026-11-30T13:54:37.277Z",
+      "activatedAt": "2026-11-30T13:54:37.277Z"
+    },
+    {
       "id": "USER-86984a6f347c6c1407e01cfc",
       "fullName": "Eniola okikiola",
       "username": "morenikeji",
