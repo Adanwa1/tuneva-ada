@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-73db5e054bf4b2ec4722bd34",
+      "fullName": "Choice Etta",
+      "username": "kejiechoice54",
+      "email": "kejiechoice54@gmail.com",
+      "phone": "08085517596",
+      "passwordHash": "b63ef13565be655e9223785c4754987c:8ef9b27618eb671583b532d9bfd827927ec4a8eede3e75fffe6b4f348cbddf3f56430bb17cedd7dbc659ad0ab5c5683afc3cfb6e79402d984fcc3c97a48d5200",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-6fa4577c208a9d0d35648e81",
+      "createdAt": "2026-11-30T14:36:23.728Z",
+      "activatedAt": "2026-11-30T14:36:23.728Z"
+    },
+    {
       "id": "USER-fe2df7ab18a58599eb72561b",
       "fullName": "David Victoria",
       "username": "vicky",
