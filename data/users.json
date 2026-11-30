@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-77fba7a86b070a643384bf00",
+      "fullName": "Ani kamsi pascaline",
+      "username": "kam_cee",
+      "email": "pascalinekamsi@gmail.com",
+      "phone": "09167935613",
+      "passwordHash": "db0b3bba4f09741a691b14848ba5a2ec:1caa39413df1908c7b2ea7e7750663fb82c38fa3e9541f877b3eb39104986d452d93165c9488e3d0ce0d61951df3942ecd9d4f469ad6523ba0cdbe4a326a61da",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-340daf8f96f25014674dd7c2",
+      "createdAt": "2026-11-30T19:31:25.464Z",
+      "activatedAt": "2026-11-30T19:31:25.464Z"
+    },
+    {
       "id": "USER-0104d947d3539f8a7d307071",
       "fullName": "Chisom Gabriel ohakwe",
       "username": "chisomzy",
