@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-43ca11e8b6ede3b7023ae72f",
+      "fullName": "Esther Ebube",
+      "username": "esther",
+      "email": "estherebube82@gmail.com",
+      "phone": "08074611789",
+      "passwordHash": "07a751147d7c8c6e629615f6271db778:f169f903979f40095c971bbb7ac825de82c9cc4c87f3e4e790a359719463ca7e453647b145731b03eafa1b7b714cb4bd8d0b7d0f506c1a7f90d4eabdfe68e351",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-890db3b2e609e47f6ffff856",
+      "createdAt": "2026-11-30T21:50:21.566Z",
+      "activatedAt": "2026-11-30T21:50:21.566Z"
+    },
+    {
       "id": "USER-84579d888e0acfac0b06c5a1",
       "fullName": "Najeebah bakare",
       "username": "tenny",
