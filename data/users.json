@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-86984a6f347c6c1407e01cfc",
+      "fullName": "Eniola okikiola",
+      "username": "morenikeji",
+      "email": "eniolaimole19@gmail.com",
+      "phone": "09167848648",
+      "passwordHash": "a3359dbacde8d1f3cfee90e087bda3f7:31c21b89ff58e8dc700bad899aa9302893388ca282f92bb5e2a0c88653394c2d3aea155fca14a5e70fccdeb8ec1f6f7aa4f324ac05bda2cddeb0837c289a7b6e",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-9403e8564b749f029c6f6a2f",
+      "createdAt": "2026-11-30T13:43:49.968Z",
+      "activatedAt": "2026-11-30T13:43:49.968Z"
+    },
+    {
       "id": "USER-70b6fe4ccd307f9c9dd45e92",
       "fullName": "Victoria Chukwuma",
       "username": "ria",
