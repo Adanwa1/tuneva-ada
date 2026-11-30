@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-1ea11936277c88feb686cc39",
+      "fullName": "Amanda emeafu",
+      "username": "amanda",
+      "email": "chimamandaemeafu@gmail.com",
+      "phone": "08126691977",
+      "passwordHash": "69c06b7406f233c7a6e58fff1c6c17cd:7cec5affc0878ee1eed9a3494f42b9d3ca8518d7707236acf9343efbfdc88680037b235a84c85a5a3eeb00b68727a01d0d32e8ad884ae709b89cc51ebd332ede",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-bfc30ec9f2b86ee024c2d5ea",
+      "createdAt": "2026-11-30T16:25:56.693Z",
+      "activatedAt": "2026-11-30T16:25:56.693Z"
+    },
+    {
       "id": "USER-7b3d47a0741ae735520c52a7",
       "fullName": "Esther Monday",
       "username": "monday2003",
