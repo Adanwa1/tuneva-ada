@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-0d4ad8b2f2bf5e011852cd31",
+      "fullName": "Talent zamifue",
+      "username": "blackyy",
+      "email": "zamifuetalent@gmail.com",
+      "phone": "08117285889",
+      "passwordHash": "79d7ce56f127c0a0b0686123f4119622:1ac8ad1417440567814016f8ce010886602140c01a96d6deef57b232451b06ca83aa7f850fc70e4c85c09b11d5f364549d0814af5fe0064c61cfff8055963253",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-819ba52f4af3454bfd0f6804",
+      "createdAt": "2026-11-30T15:14:16.515Z",
+      "activatedAt": "2026-11-30T15:14:16.515Z"
+    },
+    {
       "id": "USER-c7172b23c3f932846c4345e5",
       "fullName": "Nathaniella kenneth",
       "username": "nathaniella",
