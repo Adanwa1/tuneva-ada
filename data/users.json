@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-fe2df7ab18a58599eb72561b",
+      "fullName": "David Victoria",
+      "username": "vicky",
+      "email": "victoriaonya611@gmail.com",
+      "phone": "09020401572",
+      "passwordHash": "a746a32f21f6d07d067629a120174403:16d456e4667d8217e71a3b58a694ed23b0d52edc408085a2d36794de0b3bb99a9ef41298f97bca429e0e0eaf8626f8ca7f9df82005d8f5b0f5ea51de6d375b7b",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-ecb0f2c9d477e99267736f58",
+      "createdAt": "2026-11-30T14:29:58.434Z",
+      "activatedAt": "2026-11-30T14:29:58.434Z"
+    },
+    {
       "id": "USER-69d6d2a736c6982ca3499b2f",
       "fullName": "EGAJI JOY",
       "username": "natacha",
