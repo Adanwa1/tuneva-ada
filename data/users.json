@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-f570af1aecdcc6c344185278",
+      "fullName": "Emeledor Oyintari",
+      "username": "oyintari",
+      "email": "divineemeledor@gmail.com",
+      "phone": "07088245500",
+      "passwordHash": "8d0994c4cf1a4eebde4928f0304d7f06:10190a666111bee1f05cf7a81cc76b2dd2d90c1f105430eecbb37c9ebd0e3d742c4d25d882e5dcd6a31d1c4d40263213c66619557d3e8d4e9a4402f78e435e24",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-b710a194ad369e0b54e1c3e2",
+      "createdAt": "2026-11-30T11:19:54.805Z",
+      "activatedAt": "2026-11-30T11:19:54.805Z"
+    },
+    {
       "id": "USER-0ce2c3cc331bbdd901eaeea2",
       "fullName": "Oseyomon Doris",
       "username": "onose222",
