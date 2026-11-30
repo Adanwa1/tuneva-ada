@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-7d4cc6abce89ce76efd3a985",
+      "fullName": "Priscilla Akpan",
+      "username": "priscy",
+      "email": "akpanpriscilla61@gmail.com",
+      "phone": "08167580270",
+      "passwordHash": "0107f17430c1e20121196ae5f2b6a17c:5344f6135aa8b211d0a7b99c971ceeacbb46422e3e69a4f1258e678761b576eb868d57bce623c8edaa013db3e67489165a7d48458e61af1d37b7dc4d1c7ed5e4",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-67a42fb34d79e95a54c5bf79",
+      "createdAt": "2026-11-30T22:18:00.929Z",
+      "activatedAt": "2026-11-30T22:18:00.929Z"
+    },
+    {
       "id": "USER-43ca11e8b6ede3b7023ae72f",
       "fullName": "Esther Ebube",
       "username": "esther",
