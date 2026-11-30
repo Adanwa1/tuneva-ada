@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-0ce2c3cc331bbdd901eaeea2",
+      "fullName": "Oseyomon Doris",
+      "username": "onose222",
+      "email": "onosepatken@gmail.com",
+      "phone": "08119036359",
+      "passwordHash": "3067b96af96c009eef1c63f8d4d2d73a:ae6aacc185bf4cd05f510ad1c71a96b19ba571a49c80d093735cd832cf64b66541df80dc68b7647a7186ebccacbc6867095d6f6b0caced4425e2857978d53594",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-0d0d84dc53c05bfed078dcad",
+      "createdAt": "2026-11-30T11:03:21.669Z",
+      "activatedAt": "2026-11-30T11:03:21.669Z"
+    },
+    {
       "id": "USER-706faea45f3ed9ac798d583f",
       "fullName": "Comfort David",
       "username": "diana2006",
