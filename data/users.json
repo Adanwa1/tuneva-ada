@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-7b3d47a0741ae735520c52a7",
+      "fullName": "Esther Monday",
+      "username": "monday2003",
+      "email": "yachat92@gmail.com",
+      "phone": "07026930251",
+      "passwordHash": "14b6c057c8725adbca8e87757debc3e5:f72daf47ccefdcbb3ffc74fc173c4f4123e96e0f2acc5d5cfcad3f5b773995500e31450c30241a9a600ae7fa52bb6906c7f571dd92d22fd80294b989a50e5ccd",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-acdeac2d9e6d0edeeec10d98",
+      "createdAt": "2026-11-30T15:16:12.740Z",
+      "activatedAt": "2026-11-30T15:16:12.740Z"
+    },
+    {
       "id": "USER-0d4ad8b2f2bf5e011852cd31",
       "fullName": "Talent zamifue",
       "username": "blackyy",
