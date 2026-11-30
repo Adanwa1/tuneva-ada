@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-c7172b23c3f932846c4345e5",
+      "fullName": "Nathaniella kenneth",
+      "username": "nathaniella",
+      "email": "nathaniella@2010.com",
+      "phone": "07070126781",
+      "passwordHash": "dbd503ecab942b5aa649cb34cf21f970:4287f722554982578e62fcf3cbab0fe0748caafb3dc59101db7f346908426967128c1de363a9b194212d3eee16a98f7bf7654a00e8893c0fb5cb253cc9346984",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-26be92d23fff4fbfa0f08e5b",
+      "createdAt": "2026-11-30T14:45:01.324Z",
+      "activatedAt": "2026-11-30T14:45:01.324Z"
+    },
+    {
       "id": "USER-7d8fe3e57b5b9145f670fecc",
       "fullName": "Anne Phillip",
       "username": "anne",
