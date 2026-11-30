@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-bb3236f2ac88720e8729f2c3",
+      "fullName": "Kehinde Diya",
+      "username": "okehinde12345",
+      "email": "iyiolaeniola64@gmail.com",
+      "phone": "09072361989",
+      "passwordHash": "d449b48258d168bf2e66036e243c2443:677f000ba8c07c4fa670b00240b795fb2ba1ed4364585beb15056d09fb3ef6fcd5b3134e7621fd3a78679cf0c89b7da84c0938ac6b1c77f72aa40149091d3ab9",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-c3965dd635da323992aadeb6",
+      "createdAt": "2026-11-30T17:31:53.847Z",
+      "activatedAt": "2026-11-30T17:31:53.847Z"
+    },
+    {
       "id": "USER-1ea11936277c88feb686cc39",
       "fullName": "Amanda emeafu",
       "username": "amanda",
