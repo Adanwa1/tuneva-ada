@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-cc225f93884bf5d22f1ad061",
+      "fullName": "Blessing  .O. christy",
+      "username": "blessing",
+      "email": "blessingob93@gmail.com",
+      "phone": "07035893569",
+      "passwordHash": "d0968f567f54f2d89f157eb04e8d8e71:cd45d39e9c78a3de605f2999f91c6550bcb06fe2687848f40909a7a3f682a4946cc9962647ffaad224d654ce1ea4adab7609fb1d353914f5c27f4a71efa5ce87",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-708968f2111c7113ad144bfb",
+      "createdAt": "2026-12-01T08:38:58.304Z",
+      "activatedAt": "2026-12-01T08:38:58.304Z"
+    },
+    {
       "id": "USER-9f4e5f0145a0488ef8559f70",
       "fullName": "Biobele Graham Douglas",
       "username": "bio",
