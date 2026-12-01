@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-9f4e5f0145a0488ef8559f70",
+      "fullName": "Biobele Graham Douglas",
+      "username": "bio",
+      "email": "biogdworks@gmail.com",
+      "phone": "08022069013",
+      "passwordHash": "96e3aec7f1cb8092b70699d2dbea324b:727ff950ec7ca7c3770ab0e68255f3cd9dd60b331f834caa1295768bb3fe180199fe3436da1fa002aa6b46ed7b86464c0218a854fb0d0eb6969d57b0226ce818",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-ef6476054561d02db40fb426",
+      "createdAt": "2026-12-01T07:40:41.845Z",
+      "activatedAt": "2026-12-01T07:40:41.845Z"
+    },
+    {
       "id": "USER-95a035807d01d37c1745b6eb",
       "fullName": "Queen 1",
       "username": "queen",
