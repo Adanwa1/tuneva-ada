@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-95a035807d01d37c1745b6eb",
+      "fullName": "Queen 1",
+      "username": "queen",
+      "email": "confidencenkem380@gmail.com",
+      "phone": "08148372087",
+      "passwordHash": "e67fd577ea2c631a28e0b4d6f1039e52:b18edf1d2fe3e4705534b1db75ebf2885ab3ce4ecca7b9480f9281c71fd791ae36788ed0076a9e50465cd46646aaa96bf2544b524edfd893ea6344c24bb6a02f",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-773ffec38e128798a3ef97ea",
+      "createdAt": "2026-12-01T05:45:18.358Z",
+      "activatedAt": "2026-12-01T05:45:18.358Z"
+    },
+    {
       "id": "USER-7d4cc6abce89ce76efd3a985",
       "fullName": "Priscilla Akpan",
       "username": "priscy",
