@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-965d7afa1a7b2a9ae29ab2f5",
+      "fullName": "Rosella belle",
+      "username": "rosella",
+      "email": "afowobiblessing@gmail.com",
+      "phone": "09032508501",
+      "passwordHash": "9195d9ac9c43520bc3eb2cb56ded0b74:e3d4478ded2e1785d30b4fa79a435c0a3e091d636d71e4af385f5cf98667f57efc4d57a80539eb1247882ffda77c317a452153f1a90c273fc31b2248c4e76d06",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-460580357ee2a77f5b570ad5",
+      "createdAt": "2026-12-02T16:08:45.130Z",
+      "activatedAt": "2026-12-02T16:08:45.130Z"
+    },
+    {
       "id": "USER-b7fec3f74c59e9b178b9e260",
       "fullName": "Biobele  Bella Graham Douglas",
       "username": "bibi",
