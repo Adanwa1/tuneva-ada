@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-be5bf77242a4308944be21c0",
+      "fullName": "Adewusi nifemi",
+      "username": "nifemi1",
+      "email": "adewusioluwanifemisarah@gmail.com",
+      "phone": "09039609285",
+      "passwordHash": "4553d89e4e54bd6a8496246076202ba3:1f4519014e511f4cbdbffe621d5e0af3b7cfc3b0dbbf1ecdf49443cc5f8e96909a60b8f1d10c2ff36d5039f11f9a3fd3526bd4c53a45256aa2ac79be1a7c296a",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-07d809d0266ebdd4fb062276",
+      "createdAt": "2026-12-05T10:09:47.456Z",
+      "activatedAt": "2026-12-05T10:09:47.456Z"
+    },
+    {
       "id": "USER-965d7afa1a7b2a9ae29ab2f5",
       "fullName": "Rosella belle",
       "username": "rosella",
