@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-4a8514338b89a88b74824f82",
+      "fullName": "Ijaoye Karimat oluwasikemi",
+      "username": "karrygold",
+      "email": "karimatijaoye@gmail.com",
+      "phone": "08058170860",
+      "passwordHash": "8a9af2b21c14ef9174ebc8caebfc408c:bbe3028c8d6f7c2581a7620eaca9330c9fb21c743aea1fb4c46698fbeff49786602c3c78a8a85e9c11054c65f42eeb19fb5a6404494f92f2066f84ac14ca8d38",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-08e72bdf973bf64b212d0aad",
+      "createdAt": "2026-12-06T17:48:07.958Z",
+      "activatedAt": "2026-12-06T17:48:07.958Z"
+    },
+    {
       "id": "USER-be5bf77242a4308944be21c0",
       "fullName": "Adewusi nifemi",
       "username": "nifemi1",
