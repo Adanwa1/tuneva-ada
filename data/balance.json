@@ -1,5 +1,5 @@
 {
-  "balance": 465600,
+  "balance": 474900,
   "currency": "NGN",
   "processedPaymentIds": [
     "PAY-TUNEVA-9f910cc3427b48a662d8a982",
@@ -77,6 +77,7 @@
     "PAY-TUNEVA-5cd15c000719ae58084061d2",
     "PAY-TUNEVA-460580357ee2a77f5b570ad5",
     "PAY-TUNEVA-07d809d0266ebdd4fb062276",
-    "PAY-TUNEVA-08e72bdf973bf64b212d0aad"
+    "PAY-TUNEVA-08e72bdf973bf64b212d0aad",
+    "PAY-TUNEVA-fd558bd094d1ed45ed593e40"
   ]
 }
