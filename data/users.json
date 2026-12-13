@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-2a198303e6ac9ac8e0467687",
+      "fullName": "Jacqueline adaora",
+      "username": "chukwuemeka",
+      "email": "ubanwachukwuemeka@gmail.com",
+      "phone": "07053975261",
+      "passwordHash": "31707f0796679bd8d8bb37a2b153d926:7b304d6fa9945eb5dd8a79c1274e68106450fccb71f7b7b1a7df79d540575b87010f445a6993fe46ebc61af4ff3372c44035b83c103998a21651a6fa6f32a607",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-fd558bd094d1ed45ed593e40",
+      "createdAt": "2026-12-13T13:00:59.996Z",
+      "activatedAt": "2026-12-13T13:00:59.996Z"
+    },
+    {
       "id": "USER-4a8514338b89a88b74824f82",
       "fullName": "Ijaoye Karimat oluwasikemi",
       "username": "karrygold",
